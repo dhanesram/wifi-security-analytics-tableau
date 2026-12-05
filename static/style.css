@@ -1,0 +1,6 @@
+body { background:#f3f6fb; color:#1e293b; font-family:Inter,system-ui,sans-serif; }
+.navbar { background:#13243a; }
+.filter-panel,.kpi,.chart-card { background:white; border:1px solid #e3eaf3; border-radius:16px; padding:18px; box-shadow:0 4px 16px rgba(24,48,80,.04); }
+.kpi { height:100%; display:flex; flex-direction:column; gap:8px; }
+.kpi small { color:#64748b; }.kpi strong { font-size:1.8rem; }
+.kpi.danger strong { color:#dc2626; }.kpi.warning strong { color:#d97706; }.kpi.success strong { color:#15803d; }

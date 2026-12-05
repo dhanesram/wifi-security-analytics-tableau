@@ -1,0 +1,1 @@
+Place a CSV export of your Wi-Fi scan history here as wifi_history.csv.
